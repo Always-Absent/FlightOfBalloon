@@ -1,0 +1,12 @@
+{
+  "name": "Fan of Balloon DLC: Flight Builder",
+  "short_name": "Fan of Balloon DLC: Flight Builder",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
